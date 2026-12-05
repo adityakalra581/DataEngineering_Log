@@ -3,7 +3,7 @@
 
 ---
 
-## 1. Agentic Migration with Snowflake (AIM) — Ruchi Soni
+## 1. Agentic Migration with Snowflake (AIM)
 
 **What it is:** Snowflake AIM (Agentic Migration) is an end-to-end, AI-agent-driven migration service covering the full lifecycle — assessment, dependency discovery, code conversion, validation, testing, and post-migration monitoring.
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 2. Horizon Context & Cortex Sense — Riya Khandelwal
+## 2. Horizon Context & Cortex Sense
 
 **What it is:** Snowflake Horizon (catalog/governance layer) + Cortex Sense, focused on making enterprise data properly *understandable* to AI agents — not just accessible.
 
@@ -36,7 +36,7 @@
 
 ---
 
-## 3. Document Intelligence — Deepti Agrawal
+## 3. Document Intelligence
 
 **What it is:** Using Snowflake to turn unstructured documents into structured, queryable, and actionable data — demoed via two projects.
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 4. No More Ad-Hoc Requests: Snowflake CoWork — Priya Chauhan
+## 4. No More Ad-Hoc Requests: Snowflake CoWork
 
 **Problem statement:** Business users repeatedly go back to data engineers for one-off requests that existing dashboards can't answer, creating a constant stream of ad-hoc work for DE teams.
 
